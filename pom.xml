@@ -15,8 +15,8 @@
     <groupId>com.workshop</groupId>
     <artifactId>workshop-app</artifactId>
     <version>1.0.0</version>
-    <name>workshop-app</name>
-    <description>Course Registration Portal - training application for the DevSecOps workshop (intentionally contains security flaws)</description>
+   <name>workshop-app</name>
+<description>Course Registration Portal - DevSecOps Workshop - Roll No: STU-00061</description>
 
     <properties>
         <java.version>21</java.version>
